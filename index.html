@@ -1,0 +1,95 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Full-Stack Developer Portfolio</title>
+  <meta name="description" content="Portfolio website for a full-stack developer." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero" id="top">
+    <nav class="nav container">
+      <a class="brand" href="#top">DEV.PORTFOLIO</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <div class="hero-content container reveal">
+      <p class="eyebrow">Full-Stack Developer</p>
+      <h1>Building robust products from database to interface.</h1>
+      <p class="subtitle">
+        TypeScript, JavaScript, React, Python and PHP are my tools of choice to create performant and maintainable applications. 
+      </p>
+      <a class="btn" href="#projects">View My Work</a>
+    </div>
+
+    <div class="shape shape-one" aria-hidden="true"></div>
+    <div class="shape shape-two" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <section class="about container reveal" id="about">
+      <h2>About Me</h2>
+      <p>
+
+My name is Ivan Castellanos and for the last 15 years I have worked as a Software Engineer using JavaScript, TypeScript, PHP and Python. Most things I have created cannot be shared here, they are private projects for clients, but I have also built some public ones that you can check out below. I am currently looking for new opportunities to build performant and maintainable applications.
+      </p>
+    </section>
+
+    <section class="projects container" id="projects">
+      <div class="section-title reveal">
+        <h2>Featured Websites</h2>
+        <p>Three recent builds with placeholder content.</p>
+      </div>
+
+      <div class="project-grid">
+        <article class="card reveal">
+          <img src="comparalibre.png" alt="Placeholder preview for Website 1" />
+          <div class="card-body">
+            <h3>ComparaLibre.com</h3>
+            <p>
+My own phone price comparison site with a responsive design called ComparaLibren (in Spanish, for a Colombian audience) made using Django, Django Rest Framework, HTML/CSS and Puppeteer (the NodeJS web scraping library by Google).
+</p>
+            <a href="https://www.comparalibre.com/" aria-label="Open Website 1">Visit Project</a>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <img src="slitherpong.png" alt="Placeholder preview for Website 2" />
+          <div class="card-body">
+            <h3>Slitherpong</h3>
+            <p>SlitherPong is a web video game mashup of Snake and Pong where you are a moving wall and must survive levels by avoiding holes and keeping the ball alive.</p>
+            <a href="https://www.slitherpong.com/" aria-label="Open Website 2">Visit Project</a>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <img src="notsoaaa.png" alt="Placeholder preview for Website 3" />
+          <div class="card-body">
+            <h3>NotSoAAA</h3>
+            <p>My own site to discover Video Games on Steam with Few Reviews. Explore and uncover hidden gems that didn't make it big.</p>
+            <a href="https://www.notsoaaa.com/" aria-label="Open Website 3">Visit Project</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="container reveal">
+      <h2>Let’s Work Together</h2>
+      <p>ivanca@gmail.com | +57 305 85 73 460</p>
+      <a class="btn secondary" href="mailto:ivanca@gmail.com">Contact Me</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
